@@ -1,0 +1,6 @@
+{
+  "name": "Pustaka LARSI",
+  "description": "Aplikasi pembelajaran, pencarian cepat, galeri gambar, dan Text-to-Speech untuk materi akreditasi rumah sakit LARSI berbasis PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
